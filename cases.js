@@ -2,7 +2,7 @@ const ids=['buyer-agent','nasi','jodoo','squeeze'],order=[0,2,1,3];
 function catalog(){let a=works()
 a[0]=['RiskChat · 海外买方尽调助手','RiskChat · Buyer due diligence','','当买方公开信息有限时，帮助出口企业判断付款风险，明确能否发货、可发多少、还需满足哪些条件。','Help exporters assess payment risk with limited public information and decide whether, how much and under what conditions to ship.']
 a[2]=['Jodoo 与简道云 · 产品迭代','Jodoo & Jiandaoyun',tr('帆软','FanRuan'),'从 38 条反馈中梳理 8 类流程提醒场景，优先解决异常结束后发起人不知情的问题。为海外用户梳理日期、数字和周起始日规则。','Grouped 38 requests into eight scenarios to prioritize alerts for unexpected workflow endings. Defined date, number and week settings for international users.']
-a[3]=['赛博捏捏','Cyber Nienie','Vibe Coding','从看解压视频到亲手捏碎脆皮。我用 Vibe Coding 做了一款可反复体验的 3D 网页玩具，试试用手指戳或整手抓。','From watching satisfying videos to cracking the shell yourself. I built a replayable 3D toy with AI-assisted coding. Try a poke or a full squeeze.']
+a[3]=['赛博捏捏','Cyber Nienie','Vibe Coding','一款以触感为灵感的 3D 解压玩具。通过形变和声音模拟脆皮碎裂、吐司慢回弹等五种材质反馈。','A 3D stress toy exploring five material responses, from a cracking shell to slow-rising toast, through deformation and sound.']
 a[1][3]='2023 年，我带领团队把 GPT-3.5 接入微信小程序，将开放式对话拆成口语陪练、作业辅导等学习场景。内测首周日活突破 3,000。'
 a[1][4]='In 2023, I led a team building a GPT-3.5 WeChat mini program around speaking practice and homework help. Daily users passed 3,000 in the first beta week.'
 return a}
@@ -15,9 +15,9 @@ tr('独立开发 · 交互设计与 3D 实现','Solo developer · Interaction de
 ][k]+'</div>'}
 function workList(){return order.map(k=>{
 const [zh,eng,tag,c,e]=catalog()[k],active=k===part
-return '<div class="entry"><button data-part="'+k+'" aria-expanded="'+active+'">'+tr(zh,eng)+'<small>'+(k===0?tr('原型','Prototype'):tag)+'　'+(active?'−':'+')+'</small></button>'+(active?credit(k)+'<p>'+tr(c,e)+'</p><div class="actions">'+(k===3?'<a class="play" href="./game.html" target="_blank" rel="noopener">'+tr('大屏试玩','Open game')+'</a>':'')+'<button id="detail">'+tr('阅读完整案例','Explore case study')+'</button></div>':'')+'</div>'}).join('')}
+return '<div class="entry"><button data-part="'+k+'" aria-expanded="'+active+'">'+tr(zh,eng)+'<small>'+(k===0?tr('原型','Prototype'):tag)+'　'+(active?'−':'+')+'</small></button>'+(active?credit(k)+'<p>'+tr(c,e)+'</p><div class="actions">'+'<button id="detail">'+tr('阅读完整案例','Explore case study')+'</button></div>':'')+'</div>'}).join('')}
 function casePanel(){
-if(part===3)return '<figure class="realgame"><iframe title="'+tr('赛博捏捏试玩','Play Cyber Nienie')+'" src="./game.html"></iframe></figure>'
+if(part===3)return '<figure class="realgame"><iframe title="'+tr('赛博捏捏静态示意图','Cyber Nienie illustration')+'" src="./game.html?preview=1"></iframe></figure>'
 if(part===1)return '<figure class="nasi"><button class="phone" aria-label="'+tr('查看纳思案例','Read Nasi case')+'"></button><div>'+[tr('产品界面','Overview'),tr('口语陪练','Speaking'),tr('作业辅导','Homework')].map((label,i)=>'<button data-nasi="'+[19,18,17][i]+'">'+label+'</button>').join('')+'</div></figure>'
 const risk=part===0
 return `<figure class="studio ${risk?'sand':'sage'}"><div class="sample">
@@ -71,8 +71,8 @@ chapter(tr('从校园内测到订阅尝试','From campus beta to subscriptions')
 chapter(tr('看别人捏已经很解压了，自己动手呢？','What if I could squeeze it myself?'),tr('我喜欢看脆皮捏捏一片片裂开。可实体玩具要花钱买，有些脆皮捏碎后很难复原。一遍遍买新的，也会多出不少废弃材料。我想做一个打开网页就能玩的版本，让人自己决定从哪里捏、捏多深，碎了还能再来一次。','I love watching brittle shells crack. Some physical toys are hard to restore, and replacing them costs money and creates waste. I wanted a version anyone could open, squeeze exactly where they wanted, and reset.'))+
 chapter(tr('用声音和形变回应每一次按压','Making each press feel different'),tr('我独立设计并开发了这个 3D 玩具。手指戳会让局部凹下去，整手抓则挤压更大的范围。按得越久，凹得越深。脆皮从指尖附近逐片裂开，每掉一片都触发碎屑和声音。松开慢回弹吐司，它会一点点鼓回来。','I designed and coded the 3D toy. A poke makes a local dent, a grab squeezes a wider area, and holding deepens the press. Shell fragments break away with synchronized sound and crumbs. The toast slowly recovers when released.'))+
 chapter(tr('同一个动作，五种反馈','Five responses to one gesture'),tr('除了脆皮和慢回弹，还有抓紧时冒泡的碳酸、捏过的地方会发亮的荧光，以及松手后还会晃动的软糯。也可以上传图片，自动抠图或手动圈选，把喜欢的图案变成捏捏。','Alongside brittle shells and slow rebound, there are sparkling bubbles, glowing pressure marks and a soft wobble. Upload a photo and use the automatic cutout or trace a shape to make your own toy.'))+
-chapter(tr('想捏就捏，碎了也没关系','Crack it again'),tr('点「换新的」或「复原」就能重新开始。我希望朋友收到网址就能直接玩，随时给自己几分钟放松的时间。','Reset the toy and play again. I wanted friends to be able to open a link and take a short break without installing anything.'))+
-'<a class="play" href="game.html" target="_blank" rel="noopener">'+tr('大屏试玩','Open game')+'</a>　<a href="https://github.com/xinye1174-create/cyber-nienie" target="_blank" rel="noopener">GitHub ↗</a>'
+chapter(tr('想捏就捏，碎了也没关系','Crack it again'),tr('点「换新的」或「复原」就能重新开始。我希望朋友收到网址就能直接玩，随时给自己几分钟放松的时间。','Reset the toy and play again. I wanted friends to be able to open a link and take a short break without installing anything.'))
+
 
 d.innerHTML='<div class="reading"><div class="readerbar">'+catalog()[part][+en]+'<button id="close">'+tr('返回作品集','Back to portfolio')+'　×</button></div><article>'+credit(part)+body+'</article></div>'
 q('#close').onclick=()=>d.close();d.showModal();d.scrollTop=0
