@@ -71,7 +71,7 @@ chapter(tr('从校园内测到订阅尝试','From campus beta to subscriptions')
 chapter(tr('看别人捏已经很解压了，自己动手呢？','What if I could squeeze it myself?'),tr('我喜欢看脆皮捏捏一片片裂开。可实体玩具要花钱买，有些脆皮捏碎后很难复原。一遍遍买新的，也会多出不少废弃材料。我想做一个打开网页就能玩的版本，让人自己决定从哪里捏、捏多深，碎了还能再来一次。','I love watching brittle shells crack. Some physical toys are hard to restore, and replacing them costs money and creates waste. I wanted a version anyone could open, squeeze exactly where they wanted, and reset.'))+
 chapter(tr('用声音和形变回应每一次按压','Making each press feel different'),tr('我独立设计并开发了这个 3D 玩具。手指戳会让局部凹下去，整手抓则挤压更大的范围。按得越久，凹得越深。脆皮从指尖附近逐片裂开，每掉一片都触发碎屑和声音。松开慢回弹吐司，它会一点点鼓回来。','I designed and coded the 3D toy. A poke makes a local dent, a grab squeezes a wider area, and holding deepens the press. Shell fragments break away with synchronized sound and crumbs. The toast slowly recovers when released.'))+
 chapter(tr('同一个动作，五种反馈','Five responses to one gesture'),tr('除了脆皮和慢回弹，还有抓紧时冒泡的碳酸、捏过的地方会发亮的荧光，以及松手后还会晃动的软糯。也可以上传图片，自动抠图或手动圈选，把喜欢的图案变成捏捏。','Alongside brittle shells and slow rebound, there are sparkling bubbles, glowing pressure marks and a soft wobble. Upload a photo and use the automatic cutout or trace a shape to make your own toy.'))+
-chapter(tr('想捏就捏，碎了也没关系','Crack it again'),tr('按「#」复原，或按「随机」换一款。在 TapTap 搜索「捏捏来电」就能玩。','Press # to reset or try a random toy. Search for 捏捏来电 on TapTap.'))+tapLink()
+chapter(tr('想捏就捏，碎了也没关系','Crack it again'),tr('按「#」复原，或按「随机」换一款。点击下方按钮，就能去 TapTap 玩《捏捏来电》。','Press # to reset or try a random toy. Play Nienie Calling on TapTap below.'))+tapLink()
 
 
 d.innerHTML='<div class="reading"><div class="readerbar">'+catalog()[part][+en]+'<button id="close">'+tr('返回作品集','Back to portfolio')+'　×</button></div><article>'+credit(part)+body+'</article></div>'
@@ -93,4 +93,4 @@ const skillNotes=[
 ['参与泰国、安哥拉等市场的投资可行性研究。','Investment feasibility research in Thailand and Angola.'],
 ['将市场供需分析用于投资项目收益测算。','Using market research to model investment returns.']];
 
-function tapLink(){return '<a style="display:inline-block;color:white;background:#9c3451;padding:10px 18px;font:13px sans-serif;text-decoration:none;border-radius:28px" href="https://www.taptap.cn/search/'+encodeURIComponent('捏捏来电')+'" target="_blank" rel="noopener noreferrer">'+tr('去 TapTap 搜索 ↗','Find on TapTap ↗')+'</a>'}
+function tapLink(){return '<a style="display:inline-block;color:white;background:#9c3451;padding:10px 18px;font:13px sans-serif;text-decoration:none;border-radius:28px" href="https://tap.cn/lMqGdXjO7" target="_blank" rel="noopener noreferrer">'+tr('去 TapTap 玩 ↗','Play on TapTap ↗')+'</a>'}
